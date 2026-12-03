@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Device App Redesign · Sandra Atchison</title>
+<link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html">Sandra Atchison</a>
+    <div class="links">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about" class="hide-sm">About</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Case study · FDA-regulated software</p>
+    <h1>A test clinicians can trust</h1>
+    <p class="lede" style="font-family:var(--serif);font-style:italic;">Redesigning an FDA-cleared screening app so clinicians stopped abandoning good tests.</p>
+    <div class="case-meta">
+      <span><b>My role:</b> Director of Product on the R&amp;D team (first product hire)</span>
+      <span><b>Platforms:</b> Windows, iOS, Android</span>
+      <span><b>Team:</b> engineering, QA, and UX design, working with Clinical, Regulatory, and Support</span>
+    </div>
+    <div class="stats three">
+      <div class="stat"><div class="num">3</div><div class="label">platforms, one redesign: Windows, iOS, Android</div><div class="mini-vis"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" style="width:18px;height:18px"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg></div></div>
+      <div class="stat"><div class="num">4</div><div class="label">limbs measured per test, one guided step at a time</div><div class="mini-vis"><span style="width:14px;height:14px;border-radius:50%;background:var(--teal);border:2px solid var(--teal);display:inline-block;"></span><span style="width:14px;height:2px;background:var(--teal);opacity:.4;display:inline-block;"></span><span style="width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid var(--teal);display:inline-block;"></span><span style="width:14px;height:2px;background:var(--teal);opacity:.4;display:inline-block;"></span><span style="width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid var(--teal);display:inline-block;"></span><span style="width:14px;height:2px;background:var(--teal);opacity:.4;display:inline-block;"></span><span style="width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid var(--teal);display:inline-block;"></span></div></div>
+      <div class="stat"><div class="num">15 sec</div><div class="label">per limb: the window where doubt crept in</div><div class="mini-vis"><svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true"><circle cx="18" cy="18" r="15" fill="none" stroke="#E2D6C6" stroke-width="4"/><circle cx="18" cy="18" r="15" fill="none" stroke="var(--teal)" stroke-width="4" stroke-dasharray="94.2" stroke-dashoffset="23" stroke-linecap="round" transform="rotate(-90 18 18)"/></svg></div></div>
+    </div>
+
+    <div class="split" style="margin-top:36px;">
+      <div class="sketch">
+        <div class="screen">
+          <div class="bar">Test · patient info</div>
+          <div class="grid4">
+            <div class="cell"><div class="circle">START</div>Right hand</div>
+            <div class="cell"><div class="circle">START</div>Left hand</div>
+            <div class="cell"><div class="circle">START</div>Right foot</div>
+            <div class="cell"><div class="circle">START</div>Left foot</div>
+          </div>
+        </div>
+        <div class="label">Before: unclear where and how to start</div>
+      </div>
+      <div class="sketch">
+        <div class="screen">
+          <div class="progress"><span class="dot on"></span><span class="line"></span><span class="dot"></span><span class="line"></span><span class="dot"></span><span class="line"></span><span class="dot"></span></div>
+          <div style="font-weight:600;color:var(--ink);">Right hand</div>
+          <div style="color:var(--muted);font-size:12px;">Step 1 of 4 · keep the patient still and quiet</div>
+          <div class="big">15</div>
+          <div class="ok">✓ Good measurement quality · Continue to left hand</div>
+        </div>
+        <div class="label">After: one guided step at a time</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap narrow prose">
+    <p class="eyebrow">The moment of doubt</p>
+    <h2>Fifteen seconds of second-guessing</h2>
+    <p>A clinician clips a sensor to the patient's finger and taps START. A circle begins counting down from 15.</p>
+    <p>At second 6, the circle turns orange.</p>
+    <div class="sketch" style="max-width:360px;margin:20px 0;">
+      <div class="screen" style="display:flex;gap:18px;justify-content:center;align-items:center;">
+        <div style="text-align:center;"><div class="circle" style="width:58px;height:58px;font-size:16px;">10</div><div style="font-size:11px;color:#8A8780;margin-top:6px;">Counting down</div></div>
+        <div style="color:#B5631A;font-size:20px;">→</div>
+        <div style="text-align:center;"><div class="circle orange" style="width:58px;height:58px;font-size:16px;">9</div><div style="font-size:11px;color:#B5631A;margin-top:6px;">Second 6: orange?</div></div>
+      </div>
+    </div>
+    <p>Did the patient move? Is the test ruined? Should they stop and start over?</p>
+    <p>Many clinicians did stop. They restarted tests that would have come out fine. Others pushed through and then got a warning at the end blaming movement, temperature, or lighting, without saying which. Even the IFU hedged: an orange result <em>might</em> still be usable.</p>
+    <p>Over time, clinicians stopped trusting what the app was telling them.</p>
+    <p>So clinicians kept calling with the same questions, even after training.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow prose">
+    <p class="eyebrow">What was really going on</p>
+    <h2>The user manual wasn't the problem</h2>
+    <p>It reached me as a documentation request: rewrite the measurement-quality section of the Instructions for Use (IFU), the device's user manual, so clinicians would stop calling.</p>
+    <p>So I ran the test myself, step by step. The software was working exactly as designed. There was no bug to file.</p>
+        <ul>
+      <li><strong>Two checks, one confusing screen.</strong> The app ran the FDA-cleared results algorithm plus a separate quality algorithm that flagged readings affected by patient movement or environmental factors, like a ceiling fan, ambient light, or noise, but still good enough to produce a result. Its color changed live, before it had enough data, so clinicians read it as a final result.</li>
+      <li><strong>The color didn't tell them what to do.</strong> Clinicians couldn't tell whether orange meant anything, even on tests that really were poor. Some stopped tests that would have passed; others treated orange and not-orange the same.</li>
+      <li><strong>Four START buttons, no order.</strong> One screen showed all four limbs at once. A pulsing circle hinted where to start, but nothing stopped a clinician from measuring in any order.</li>
+      <li><strong>One field, two jobs.</strong> The same patient field searched existing patients and accepted new ones typed in by hand, so clinicians never knew which one they were doing.</li>
+    </ul>
+    <p>The app had never had a designer, and it showed. No manual rewrite could fix that.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow prose">
+    <p class="eyebrow">Getting the green light</p>
+    <h2>Using a new product to fix an old one</h2>
+    <p>Rebuilding an app that technically works is hard to justify.</p>
+    <p>But a new product was on the way: a heart-failure screening test that would live as a module inside the same app. It would share the same patient flow and some of the same screens, though its test steps and results page were different.</p>
+    <p>So I made the case: don't bolt a new test onto an old design. Modernize the whole app once, and build both tests on the new foundation.</p>
+    <p>We sequenced it. The first release brought the heart-failure module into the app. The next, 5.1, delivered the full redesign.</p>
+    <p>The redesign was the last piece of a larger 5.x modernization: moving the app to the cloud, requiring individual logins, and adding EHR integrations and single sign-on for large customers.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow prose">
+    <p class="eyebrow">Building it</p>
+    <h2>Working inside FDA rules</h2>
+    <p>A medical device app can't just ship a new look. I ran working sessions with the clinical team, customer support, and account managers to pressure-test each flow against real clinic questions. Then every change went through design controls with Regulatory and QA, over several rounds of revisions, before it could ship.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow prose">
+    <p class="eyebrow">The fix</p>
+    <h2>The fix: change when the software speaks</h2>
+    <p>The core change was <em>when</em> the software speaks.</p>
+    <table class="t">
+      <tr><th>Before</th><th>After</th></tr>
+      <tr><td>A live color shifted mid-test</td><td><strong>Silence for the full 15 seconds</strong>, then one verdict</td></tr>
+      <tr><td>"Might still be usable"</td><td><strong>Clear next steps:</strong> continue, <em>may</em> remeasure, or <em>must</em> remeasure</td></tr>
+      <tr><td>A list of possible causes</td><td><strong>The actual cause</strong>, and how to fix it</td></tr>
+    </table>
+    <p>In 5.1 we improved the quality algorithm. It analyzed the waveform and raw sensor data on the device, then named the exact reason and gave a tip to fix it. Clinicians could still proceed, but now they did it knowing why. One safety net never changed: if the signal was too poor to produce a waveform at all, the app stopped them and required a remeasure.</p>
+    <p>Around that core, the app became a <strong>guided step-by-step flow</strong>, with a progress bar, a skip for missing limbs, and a modern design on all three platforms. We also added a test results page that lists every test performed and lets clinicians regenerate the PDF report.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow prose">
+    <p class="eyebrow">How we knew it worked</p>
+    <h2>Upgraded customers stopped calling</h2>
+    <p>We never ran a formal A/B test, but customers upgraded on their own schedules, so for months the old and new versions were in use side by side: same device, same kind of clinicians and patients, different software.</p>
+    <div class="cmp">
+      <div class="col old">
+        <h4>Old version</h4>
+        <div class="bubble">Do I need to stop it?</div><br>
+        <div class="bubble">Is this a real measurement?</div><br>
+        <div class="bubble">Should I remeasure?</div>
+        <div class="note">Customers who hadn't upgraded kept calling with the same questions.</div>
+      </div>
+      <div class="col new">
+        <h4>New version</h4>
+        <div class="okbox"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" style="stroke:#23573F"><path d="M5 12l5 5L20 7"/></svg> Good measurement quality · Continue to left hand</div>
+        <div class="note" style="color:var(--peach-text);margin-top:14px;">Clear answers on screen. Upgraded customers stopped calling with workflow questions.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow prose">
+    <p class="eyebrow">Lessons</p>
+    <h2>What I learned</h2>
+    <ol>
+      <li><strong>Show a result only when it's final.</strong> A color that changes partway through a test looks like a verdict to the person running it.</li>
+      <li><strong>Tell people how much to trust the result.</strong> "May remeasure" and "must remeasure" are different instructions. A single warning color can't say both.</li>
+      <li><strong>Understand the problem before you change anything.</strong> This came to me as a request to rewrite the IFU. The real problem was in the software.</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap next">
+    <a class="btn ghost" href="index.html#work">← All work</a>
+    <a class="btn" href="self-service-portal.html">Next: One login replaced three systems →</a>
+  </div>
+</section>
+
+<footer><div class="wrap">© 2026 Sandra Atchison</div></footer>
+<script data-goatcounter="https://sandcoded.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="feedback.js?v=2"></script>
+</body>
+</html>
