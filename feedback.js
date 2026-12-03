@@ -1,5 +1,8 @@
 (function () {
-  if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) return;
+  var isLocal = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+  try { if (/[?&]review\b/.test(location.search)) sessionStorage.setItem('pf-review', '1'); } catch (e) {}
+  var isReview = false; try { isReview = sessionStorage.getItem('pf-review') === '1'; } catch (e) {}
+  if (!isLocal && !isReview) return;
   var KEY = 'pf-notes';
   var page = location.pathname.split('/').pop() || 'index.html';
   function load() { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { return []; } }
@@ -20,6 +23,12 @@
     '.fb-count{position:fixed;right:18px;bottom:70px;z-index:9999;background:#fff;border:1px solid #ddd;border-radius:8px;padding:6px 10px;font:13px system-ui;color:#333}';
   document.head.appendChild(css);
 
+  if (isReview && !isLocal) {
+    var bn = document.createElement('div');
+    bn.style.cssText = 'position:sticky;top:0;z-index:9997;background:#F2E8D9;color:#5A4A36;font:14px/1.45 system-ui;padding:10px 16px;text-align:center;border-bottom:1px solid #E4D7C4;';
+    bn.textContent = 'Review mode: click "Add comment" (bottom right), click anything on the page, type your note, and hit Save. Comment on any page. When you are done, click "Copy all comments" and paste them into an email to Sandra. Thank you!';
+    document.body.insertBefore(bn, document.body.firstChild);
+  }
   var btn = document.createElement('button');
   btn.className = 'fb-btn'; btn.type = 'button'; btn.textContent = 'Add comment';
   var count = document.createElement('div'); count.className = 'fb-count';
@@ -27,7 +36,7 @@
   document.body.appendChild(btn); document.body.appendChild(count); document.body.appendChild(copy);
   copy.addEventListener('click', function () {
     var all = load();
-    var txt = all.map(function (n, i) { return (i + 1) + '. [' + n.page + '] On: "' + n.on.slice(0, 90) + '"\n' + n.note; }).join('\n\n') || 'No comments saved.';
+    var txt = 'Comments on Sandra Atchison\'s portfolio\n\n' + all.map(function (n, i) { return (i + 1) + '. [' + n.page + '] On: "' + n.on.slice(0, 90) + '"\n' + n.note; }).join('\n\n') || 'No comments saved.';
     function done(ok) { copy.textContent = ok ? 'Copied ' + all.length + ' comments' : 'Select the text below and copy'; setTimeout(function () { copy.textContent = 'Copy all comments'; }, 4000); }
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(txt).then(function () { done(true); }, function () { fallback(); });
