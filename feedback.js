@@ -19,6 +19,7 @@
     '.fb-box button{border:0;border-radius:6px;padding:7px 12px;font:600 13px system-ui;cursor:pointer}' +
     '.fb-save{background:#1B6F7E;color:#fff}.fb-cancel{background:#eee}' +
     '.fb-pin{position:absolute;z-index:9998;width:24px;height:24px;border-radius:50%;background:#E08A2E;color:#fff;font:700 12px system-ui;display:flex;align-items:center;justify-content:center;cursor:pointer}' +
+    '.fb-clear{position:fixed;right:18px;bottom:150px;z-index:9999;background:#fff;color:#9A2B2B;border:1px solid #D9A3A3;border-radius:999px;padding:7px 14px;font:600 13px system-ui;cursor:pointer}' +
     '.fb-copy{position:fixed;right:18px;bottom:110px;z-index:9999;background:#fff;color:#1B6F7E;border:1px solid #1B6F7E;border-radius:999px;padding:7px 14px;font:600 13px system-ui;cursor:pointer}' +
     '.fb-count{position:fixed;right:18px;bottom:70px;z-index:9999;background:#fff;border:1px solid #ddd;border-radius:8px;padding:6px 10px;font:13px system-ui;color:#333}';
   document.head.appendChild(css);
@@ -34,6 +35,21 @@
   var count = document.createElement('div'); count.className = 'fb-count';
   var copy = document.createElement('button'); copy.type = 'button'; copy.className = 'fb-copy'; copy.textContent = 'Copy all comments';
   document.body.appendChild(btn); document.body.appendChild(count); document.body.appendChild(copy);
+  var clr = document.createElement('button'); clr.type = 'button'; clr.className = 'fb-clear'; clr.textContent = 'Clear all comments';
+  document.body.appendChild(clr);
+  var armed = false, armTimer = null;
+  clr.addEventListener('click', function () {
+    if (!armed) {
+      armed = true; clr.textContent = 'Click again to delete all';
+      clr.style.background = '#9A2B2B'; clr.style.color = '#fff';
+      armTimer = setTimeout(function () { armed = false; clr.textContent = 'Clear all comments'; clr.style.background = ''; clr.style.color = ''; }, 4000);
+      return;
+    }
+    clearTimeout(armTimer); armed = false;
+    save([]); refreshCount();
+    clr.textContent = 'All comments cleared'; clr.style.background = ''; clr.style.color = '';
+    setTimeout(function () { clr.textContent = 'Clear all comments'; }, 3000);
+  });
   copy.addEventListener('click', function () {
     var all = load();
     var txt = 'Comments on Sandra Atchison\'s portfolio\n\n' + all.map(function (n, i) { return (i + 1) + '. [' + n.page + '] On: "' + n.on.slice(0, 90) + '"\n' + n.note; }).join('\n\n') || 'No comments saved.';

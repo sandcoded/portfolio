@@ -269,3 +269,58 @@ footer { padding: 40px 0 60px; border-top: 1px solid var(--line); color: var(--m
   .tiles { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .cmp { grid-template-columns: 1fr; }
 }
+
+/* Open-to pill, skills chips, timeline */
+.open-pill { display: inline-flex; align-items: center; gap: 8px; background: var(--peach); color: var(--peach-text); border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 600; margin-bottom: 18px; }
+.open-pill::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #3E9E6A; }
+.skills { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; margin-top: 24px; }
+.skillgrp { border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+.skillgrp h3 { font-size: 18px; margin: 0 0 10px; display: flex; align-items: center; gap: 10px; }
+.skillgrp h3 .icowrap { width: 34px; height: 34px; margin: 0; background: var(--peach); }
+.skillgrp .chip { background: #fff; }
+.tl { list-style: none; padding: 0; margin: 0; position: relative; }
+.tl::before { content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; background: var(--line); }
+.tl li { position: relative; padding: 0 0 16px 32px; font-size: 16px; }
+.tl li::before { content: ""; position: absolute; left: 0; top: 5px; width: 16px; height: 16px; border-radius: 50%; background: #fff; border: 3px solid var(--teal); box-sizing: border-box; }
+.tl li.now::before { background: var(--teal); }
+.tl .yr { font-weight: 700; color: var(--teal); margin-right: 6px; }
+.tl .sub { display: block; font-size: 14px; color: var(--muted); }
+@media (max-width: 760px) { .skills { grid-template-columns: 1fr; } }
+
+/* round 3 */
+.prose ul li::marker, .list li::marker { color: var(--teal); }
+.prose ul { list-style: none; padding-left: 0; }
+.prose ul > li { position: relative; padding-left: 22px; }
+.prose ul > li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 9px; height: 9px; border-radius: 50%; background: var(--teal); }
+.prose ul ul > li::before { background: var(--peach-text); width: 7px; height: 7px; }
+.flow3 { display: grid; grid-template-columns: minmax(0,1fr) 30px minmax(0,1fr) 30px minmax(0,1fr); align-items: stretch; margin: 18px 0 24px; }
+.flow3 .step { background: var(--peach); border-radius: 12px; padding: 16px; }
+.flow3 .step b { display: block; font-family: var(--serif); font-size: 20px; color: var(--teal); }
+.flow3 .step span { font-size: 15px; color: var(--peach-text); }
+.flow3 .arr { display: flex; align-items: center; justify-content: center; color: var(--teal); font-size: 22px; }
+.split.even { align-items: stretch; }
+.split.even > .sketch { display: flex; flex-direction: column; }
+.split.even > .sketch > .screen { flex: 1; }
+.duo { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 16px; margin: 18px 0; }
+.duo .box { border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+.duo .box .icowrap { background: var(--peach); }
+.duo h3 { font-size: 19px; margin: 0 0 6px; }
+.duo p { font-size: 16px; margin: 0; }
+@media (max-width: 760px) { .flow3 { grid-template-columns: 1fr; } .flow3 .arr { transform: rotate(90deg); padding: 4px 0; } .duo { grid-template-columns: 1fr; } }
+.skills { grid-template-columns: repeat(3, minmax(0,1fr)); }
+@media (max-width: 1000px) { .skills { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 640px) { .skills { grid-template-columns: 1fr; } }
+
+/* Third accent: coral (12/3) */
+:root { --coral: #E07A5F; --coral-soft: #FBE3DA; --coral-num: #C4572F; --coral-text: #7A3A22; }
+.open-pill { background: var(--coral-soft); color: var(--coral-text); }
+.skillgrp:nth-child(even) h3 .icowrap, .tile:nth-child(even) .icowrap, .duo .box:nth-child(even) .icowrap { background: var(--coral-soft); }
+.skillgrp:nth-child(even) .ico, .tile:nth-child(even) .ico, .duo .box:nth-child(even) .ico { stroke: var(--coral-num); }
+.card .result { border-left-color: var(--coral); }
+a.card:hover { border-color: var(--coral); }
+blockquote { border-left-color: var(--coral); }
+.eyebrow::before { content: ""; display: inline-block; width: 18px; height: 3px; background: var(--coral); border-radius: 2px; margin-right: 8px; vertical-align: middle; }
+.ba .tag.a { background: var(--coral-num); }
+
+/* quotes italic (12/3) */
+blockquote { font-style: italic; }
