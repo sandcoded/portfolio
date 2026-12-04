@@ -10,23 +10,23 @@
 
   var css = document.createElement('style');
   css.textContent =
-    '.fb-btn{position:fixed;right:18px;bottom:18px;z-index:9999;background:#1B6F7E;color:#fff;border:0;border-radius:999px;padding:12px 18px;font:600 15px system-ui;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.2)}' +
-    '.fb-on .fb-btn{background:#9A4A2E}' +
-    '.fb-on [data-fb-hover]{outline:2px dashed #E08A2E;outline-offset:3px;cursor:crosshair}' +
+    '.fb-btn{position:fixed;right:18px;bottom:18px;z-index:9999;background:#171717;color:#fff;border:0;border-radius:999px;padding:12px 18px;font:600 15px system-ui;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.2)}' +
+    '.fb-on .fb-btn{background:#0060DF}' +
+    '.fb-on [data-fb-hover]{outline:2px dashed #0060DF;outline-offset:3px;cursor:crosshair}' +
     '.fb-box{position:absolute;z-index:10000;background:#fff;border:1px solid #ccc;border-radius:10px;padding:10px;width:300px;box-shadow:0 4px 18px rgba(0,0,0,.18);font:14px system-ui}' +
     '.fb-box textarea{width:100%;height:80px;font:15px system-ui;border:1px solid #ccc;border-radius:6px;padding:6px}' +
     '.fb-box .row{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}' +
     '.fb-box button{border:0;border-radius:6px;padding:7px 12px;font:600 13px system-ui;cursor:pointer}' +
-    '.fb-save{background:#1B6F7E;color:#fff}.fb-cancel{background:#eee}' +
-    '.fb-pin{position:absolute;z-index:9998;width:24px;height:24px;border-radius:50%;background:#E08A2E;color:#fff;font:700 12px system-ui;display:flex;align-items:center;justify-content:center;cursor:pointer}' +
+    '.fb-save{background:#171717;color:#fff}.fb-cancel{background:#eee}' +
+    '.fb-pin{position:absolute;z-index:9998;width:24px;height:24px;border-radius:50%;background:#0060DF;color:#fff;font:700 12px system-ui;display:flex;align-items:center;justify-content:center;cursor:pointer}' +
     '.fb-clear{position:fixed;right:18px;bottom:150px;z-index:9999;background:#fff;color:#9A2B2B;border:1px solid #D9A3A3;border-radius:999px;padding:7px 14px;font:600 13px system-ui;cursor:pointer}' +
-    '.fb-copy{position:fixed;right:18px;bottom:110px;z-index:9999;background:#fff;color:#1B6F7E;border:1px solid #1B6F7E;border-radius:999px;padding:7px 14px;font:600 13px system-ui;cursor:pointer}' +
+    '.fb-copy{position:fixed;right:18px;bottom:110px;z-index:9999;background:#fff;color:#171717;border:1px solid #171717;border-radius:999px;padding:7px 14px;font:600 13px system-ui;cursor:pointer}' +
     '.fb-count{position:fixed;right:18px;bottom:70px;z-index:9999;background:#fff;border:1px solid #ddd;border-radius:8px;padding:6px 10px;font:13px system-ui;color:#333}';
   document.head.appendChild(css);
 
   if (isReview && !isLocal) {
     var bn = document.createElement('div');
-    bn.style.cssText = 'position:sticky;top:0;z-index:9997;background:#F2E8D9;color:#5A4A36;font:14px/1.45 system-ui;padding:10px 16px;text-align:center;border-bottom:1px solid #E4D7C4;';
+    bn.style.cssText = 'position:sticky;top:0;z-index:9997;background:#EEF5FF;color:#171717;font:14px/1.45 system-ui;padding:10px 16px;text-align:center;border-bottom:1px solid #CFE2FF;';
     bn.textContent = 'Review mode: click "Add comment" (bottom right), click anything on the page, type your note, and hit Save. Comment on any page. When you are done, click "Copy all comments" and paste them into an email to Sandra. Thank you!';
     document.body.insertBefore(bn, document.body.firstChild);
   }

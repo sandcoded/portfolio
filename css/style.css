@@ -1,17 +1,17 @@
 :root {
-  --teal: #1B6F7E;
-  --teal-dark: #145561;
-  --peach: #F2E8D9;
-  --peach-text: #5A4A36;
-  --ink: #1F2A2E;
-  --muted: #55616A;
-  --line: #E4E0D8;
+  --teal: #059669;
+  --teal-dark: #047857;
+  --peach: #F3F4F6;
+  --peach-text: #4B5563;
+  --ink: #111827;
+  --muted: #4B5563;
+  --line: #E5E7EB;
   --page: #FFFFFF;
-  --soft: #FAF7F2;
+  --soft: #F9FAFB;
   --radius: 12px;
-  --max: 1040px;
-  --serif: Cambria, Georgia, "Times New Roman", serif;
-  --sans: Calibri, Carlito, "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif;
+  --max: 1080px;
+  --serif: "Inter", "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif;
+  --sans: "Inter", "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -324,3 +324,160 @@ blockquote { border-left-color: var(--coral); }
 
 /* quotes italic (12/3) */
 blockquote { font-style: italic; }
+
+
+/* Charcoal + emerald, modern minimal (12/4) */
+:root { --coral: #059669; --coral-soft: #ECFDF5; --coral-num: #047857; --coral-text: #065F46; --charcoal: #111827; }
+body { font-size: 17px; letter-spacing: -0.005em; }
+h1, h2, h3 { font-weight: 700; letter-spacing: -0.02em; }
+h1 { letter-spacing: -0.03em; }
+.nav .brand { font-weight: 700; letter-spacing: -0.01em; }
+.eyebrow { font-size: 13px; letter-spacing: 0.06em; }
+.stat { background: var(--soft); border: 1px solid var(--line); }
+.stat .num { font-weight: 700; letter-spacing: -0.02em; }
+.btn { background: var(--charcoal); border-color: var(--charcoal); }
+.btn:hover { background: #1F2937; border-color: #1F2937; }
+.btn.ghost { background: #fff; color: var(--charcoal); border-color: var(--line); }
+.btn.ghost:hover { background: var(--soft); color: var(--charcoal); border-color: #D1D5DB; }
+.callout { background: var(--soft); border: 1px solid var(--line); color: var(--ink); }
+.flow3 .step, .mini, .tile .icowrap, .skillgrp h3 .icowrap, .duo .box .icowrap { background: var(--soft); }
+.flow3 .step { border: 1px solid var(--line); }
+.flow3 .step b { color: var(--teal-dark); }
+.chip { background: #fff; border-color: var(--line); }
+a.card:hover { border-color: var(--teal); box-shadow: 0 6px 20px rgba(17,24,39,.06); }
+.open-pill { background: var(--coral-soft); color: var(--coral-text); }
+.open-pill::before { background: var(--teal); }
+
+
+/* ==========================================================
+   Option G (12/4/2026): layout based on ramp.com, colors based on vercel.com.
+   Fonts (Inter Tight + Inter) load from the <link> in each page head.
+   ========================================================== */
+/* Option A — "Highlighter" · based on ramp.com
+   White page, near-black type, one lime highlighter accent, big light-weight headings,
+   case studies as wide rows instead of boxed cards. */
+
+:root {
+  --teal: #1A1A1A; --teal-dark: #000; --ink: #1A1A1A; --muted: #55554F; --line: #E3E3DE;
+  --soft: #F4F4F1; --peach: #F4F4F1; --peach-text: #55554F;
+  --lime: #E4F222; --lime-soft: #F5FAC2;
+  --coral: #1A1A1A; --coral-soft: #F5FAC2; --coral-num: #1A1A1A; --coral-text: #1A1A1A;
+  --radius: 6px; --max: 1160px;
+  --serif: "Inter Tight", "Inter", system-ui, sans-serif; --sans: "Inter", system-ui, sans-serif;
+}
+body { font-size: 17px; letter-spacing: -0.005em; }
+h1, h2, h3 { font-family: var(--serif); letter-spacing: -0.025em; }
+h1 { font-weight: 400; font-size: clamp(38px, 6vw, 68px); line-height: 1.04; letter-spacing: -0.035em; max-width: 15ch; }
+h2 { font-weight: 400; font-size: clamp(28px, 3.6vw, 40px); }
+h3 { font-weight: 500; }
+a { color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: #000; background: var(--lime-soft); }
+.nav { background: #fff; border-bottom: 1px solid var(--line); }
+.nav .brand { font-weight: 600; font-family: var(--serif); }
+.nav .links a { color: var(--ink); }
+.nav .links a:hover { background: none; text-decoration: underline; }
+.eyebrow { color: var(--muted); font-weight: 500; letter-spacing: .04em; }
+.eyebrow::before { background: var(--lime); height: 10px; width: 10px; border-radius: 50%; }
+.open-pill { background: var(--lime); color: #1A1A1A; border-radius: 4px; }
+.open-pill::before { background: #1A1A1A; }
+.hero { padding: 96px 0 64px; }
+.btn { background: #1A1A1A; border-color: #1A1A1A; border-radius: 6px; font-weight: 500; }
+.btn:hover { background: #000; color: #fff; }
+.btn.ghost { background: #fff; color: #1A1A1A; border-color: #CFCFC9; }
+.btn.ghost:hover { background: var(--lime); border-color: var(--lime); color: #1A1A1A; }
+
+/* Stats: one row split by rules, numbers on a highlighter stroke */
+.stats { gap: 0; border-top: 1px solid #1A1A1A; margin-top: 56px; }
+.stat { background: none; border: 0; border-radius: 0; padding: 20px 20px 0 0; }
+.stat + .stat { border-left: 1px solid var(--line); padding-left: 20px; }
+.stat .num { color: #1A1A1A; font-weight: 400; font-size: 40px; letter-spacing: -0.03em; display: inline; background: linear-gradient(transparent 58%, var(--lime) 58%); }
+.stat .label { color: var(--muted); margin-top: 10px; }
+
+/* Case studies as wide rows */
+#work .cards { grid-template-columns: 1fr; gap: 0; border-top: 1px solid #1A1A1A; }
+#work .card { display: grid; grid-template-columns: 1fr 1.3fr; column-gap: 48px; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; padding: 32px 0; }
+#work .card h3 { font-size: 28px; font-weight: 400; grid-row: span 4; letter-spacing: -0.03em; }
+#work a.card:hover { transform: none; box-shadow: none; border-color: var(--line); background: linear-gradient(90deg, var(--lime-soft), #fff 70%); }
+.card .result { background: none; border-left: 3px solid var(--lime); }
+.card .more { color: #1A1A1A; text-decoration: underline; text-underline-offset: 3px; }
+.card { border-radius: 6px; }
+a.card:hover { border-color: #1A1A1A; }
+
+.mini { background: #fff; border-top: 1px solid #1A1A1A; border-radius: 0; padding: 20px 0 0; }
+.skillgrp { border-radius: 6px; }
+.icowrap, .tile .icowrap, .skillgrp h3 .icowrap, .duo .box .icowrap { background: var(--lime) !important; }
+.ico { stroke: #1A1A1A !important; }
+.chip { background: #fff; border-color: var(--line); border-radius: 4px; }
+.tl li::before { border-color: #1A1A1A; }
+.tl li.now::before { background: var(--lime); }
+.tl .yr { color: #1A1A1A; }
+.prose ul > li::before { background: #1A1A1A; width: 6px; height: 6px; border-radius: 0; top: .7em; }
+blockquote { border-left: 6px solid var(--lime); color: #1A1A1A; font-family: var(--serif); font-style: normal; font-weight: 400; letter-spacing: -0.02em; }
+.callout { background: var(--lime-soft); border: 0; color: #1A1A1A; font-family: var(--serif); }
+table.t th { border-bottom: 1px solid #1A1A1A; }
+.flow3 .step { background: var(--soft); border: 0; }
+.flow3 .step b { color: #1A1A1A; }
+.flow3 .arr, .ba .arrow { color: #1A1A1A; }
+.steps li::before { background: var(--lime); color: #1A1A1A; }
+.steps .ai, .ba .tag.a { background: #1A1A1A; color: #fff; }
+.b.after, .barlegend .la::before { background: #1A1A1A; }
+.b.before, .barlegend .lb::before { background: #D6D6D0; }
+.sketch .dot.on, .sketch .big { border-color: #1A1A1A; }
+.sketch .dot.on { background: #1A1A1A; }
+.sketch .big { color: #1A1A1A; }
+.cmp .new { background: var(--lime-soft); }
+.cmp .new h4 { color: #1A1A1A; }
+@media (max-width: 900px) { #work .card { grid-template-columns: 1fr; } #work .card h3 { grid-row: auto; } }
+@media (max-width: 640px) {
+  .stat:nth-child(3) { border-left: 0; padding-left: 0; }
+  .stat .num { font-size: 32px; }
+}
+
+/* --- G: C palette on A layout --- */
+/* Option G — A's layout (wide case-study rows, numbers in one ruled row, big light headings, highlighter idea)
+   with C's palette: pure white, #171717 black, #EBEBEB hairlines, one blue (#0060DF).
+   The highlighter becomes a pale tint of C's blue, since C has no lime. Fonts stay A's. */
+
+:root {
+  --ink: #171717; --muted: #4D4D4D; --line: #EBEBEB; --soft: #FAFAFA; --peach: #FAFAFA; --peach-text: #4D4D4D;
+  --blue: #0060DF;
+  --lime: #CFE2FF;       /* highlighter = pale tint of C's blue */
+  --lime-soft: #EEF5FF;
+  --teal: #0060DF; --teal-dark: #0047AB;
+}
+body { color: var(--ink); }
+h1, h2, h3 { color: var(--ink); }
+
+/* Links use C's blue */
+a, .card .more { color: var(--blue); }
+a:hover { color: #0047AB; background: var(--lime-soft); }
+a.card { color: inherit; }
+.nav .brand { color: var(--ink); }
+.nav .links a { color: var(--muted); }
+.nav .links a:hover { color: var(--ink); background: none; }
+
+/* Black rules and buttons become C's #171717 */
+.stats, #work .cards { border-top-color: #171717; }
+.mini { border-top-color: #171717; }
+.btn { background: #171717; border-color: #171717; color: #fff; }
+.btn:hover { background: #383838; color: #fff; }
+.btn.ghost { background: #fff; color: #171717; border-color: var(--line); }
+.btn.ghost:hover { background: #F2F2F2; border-color: #D4D4D4; color: #171717; }
+
+/* Highlighter touches, now blue-tinted */
+/* 12/4 comments: light blue pill with no dot; keep the blue dot on section labels */
+.eyebrow::before { background: var(--blue); }
+.open-pill { background: var(--lime); color: #171717; border: 0; border-radius: 999px; }
+.open-pill::before { display: none; }
+.stat .num { color: #171717; }
+.card .result { border-left-color: var(--blue); }
+blockquote { border-left-color: var(--blue); }
+.tl li.now::before { background: var(--blue); border-color: var(--blue); }
+.icowrap, .tile .icowrap, .skillgrp h3 .icowrap, .duo .box .icowrap { background: var(--lime-soft) !important; }
+.ico { stroke: var(--blue) !important; }
+.steps li::before { background: var(--lime-soft); color: var(--blue); }
+.steps .ai, .ba .tag.a { background: var(--blue); }
+.b.after, .barlegend .la::before { background: #171717; }
+.b.before, .barlegend .lb::before { background: #D4D4D4; }
+.sketch .dot.on { background: var(--blue); border-color: var(--blue); }
+.sketch .big { border-color: var(--blue); color: var(--blue); }
