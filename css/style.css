@@ -557,4 +557,8 @@ a.techthumb img { width: 260px; max-width: 100%; border: 1px solid var(--line); 
 .qa-a.two .ms { padding: 12px; }
 .qa-a.two .ms-btns { gap: 6px; }
 .qa-a.two .ms-btn { padding: 4px 7px; }
-.qa-a.two .ms-btns { flex-direction: column; align-items: flex-start; }
+/* 12/5: wider comparison so both remeasure boxes fit their buttons side by side */
+@media (min-width: 960px) {
+  .qa { width: 880px; position: relative; left: 50%; transform: translateX(-50%); }
+  .qa-a.two .ms-btns { flex-wrap: nowrap; }
+}
