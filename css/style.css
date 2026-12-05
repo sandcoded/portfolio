@@ -481,3 +481,80 @@ blockquote { border-left-color: var(--blue); }
 .b.before, .barlegend .lb::before { background: #D4D4D4; }
 .sketch .dot.on { background: var(--blue); border-color: var(--blue); }
 .sketch .big { border-color: var(--blue); color: var(--blue); }
+
+/* ===== Ian's review, 12/5/2026 ===== */
+/* #2 stat numbers in blue; #24 solid buttons in blue */
+.stat .num { color: var(--blue); }
+.btn { background: var(--blue); border-color: var(--blue); color: #fff; }
+.btn:hover { background: #0047AB; border-color: #0047AB; color: #fff; }
+/* #9 device hero uses the portal's BEFORE → AFTER layout; grey BEFORE tag on both pages */
+.ba .tag.b { background: #F2F2F2; color: #4D4D4D; }
+.tagrow { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+.tagrow .tag { margin: 0 !important; }
+.tagnote { font-size: 14px; color: var(--muted); }
+.ba > .side > .sketch { flex: 1; display: flex; flex-direction: column; }
+.ba > .side > .sketch > .screen { flex: 1; }
+/* #22 drop rows: name, percent, then numbers on their own lines */
+.barrow .bname, .barrow .bpct, .barrow .bnums { display: block; }
+/* #25 the three points under the Already Yours intro */
+.lede-points { font-size: 19px; font-weight: 600; color: var(--ink); margin-top: -6px; }
+/* #38 keep "A. Plain list" on one line */
+.t.concepts td:first-child { white-space: nowrap; }
+/* #31 #41 click-to-enlarge images */
+a.zoom { display: block; cursor: zoom-in; }
+a.zoom:hover { background: none; }
+a.techthumb { display: inline-flex; flex-direction: column; gap: 6px; }
+a.techthumb img { width: 260px; max-width: 100%; border: 1px solid var(--line); border-radius: 8px; }
+.lightbox { position: fixed; inset: 0; z-index: 1000; background: rgba(23,23,23,.82); display: none; align-items: center; justify-content: center; padding: 48px 16px 16px; }
+.lightbox.open { display: flex; }
+.lightbox img { max-width: 100%; max-height: 100%; background: #fff; border-radius: 6px; cursor: default; }
+.lightbox .lb-close { position: absolute; top: 10px; right: 14px; font: 600 22px/1 Inter, sans-serif; color: #fff; background: none; border: 0; padding: 8px; cursor: pointer; }
+/* #8 "How we knew it worked": each old question next to the new screen that answers it */
+.qa { margin-top: 24px; }
+.qa-head { display: grid; grid-template-columns: 200px 1fr; gap: 20px; font-size: 13px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; padding-bottom: 8px; border-bottom: 1px solid #171717; }
+.qa-row { display: grid; grid-template-columns: 200px 1fr; gap: 20px; padding: 18px 0; border-bottom: 1px solid var(--line); align-items: start; }
+.qa-q .bubble { margin: 0; }
+.qa-a.two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.ms { background: #fff; border: 1px solid #D9DDE3; border-radius: 10px; padding: 14px; font-size: 13px; line-height: 1.45; display: flex; flex-direction: column; gap: 10px; }
+.ms.timer { flex-direction: row; align-items: center; gap: 16px; }
+.ms.center { align-items: center; text-align: center; }
+.ms-ring { flex: 0 0 auto; width: 64px; height: 64px; border-radius: 50%; border: 4px solid var(--blue); color: var(--blue); font-size: 24px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.ms-title { font-weight: 600; color: var(--ink); font-size: 14px; }
+.ms-text { color: var(--muted); margin: 2px 0 8px; }
+.ms-alert { border-left: 4px solid; border-radius: 6px; padding: 8px 10px; display: flex; flex-direction: column; gap: 2px; }
+.ms-alert b { color: var(--ink); }
+.ms-alert span { color: #4D4D4D; }
+.ms-alert.good { background: #E3F6EC; border-color: #1E8E5A; }
+.ms-alert.warn { background: #FDECEC; border-color: #D64545; }
+.ms-btns { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.ms-btns.center { justify-content: center; }
+.ms-btn { display: inline-block; font-size: 12px; font-weight: 600; padding: 5px 10px; border-radius: 6px; border: 1px solid #C9CED6; color: var(--ink); background: #fff; }
+.ms-btn.primary { background: var(--blue); border-color: var(--blue); color: #fff; }
+.ms-link { font-size: 12px; font-weight: 600; color: var(--blue); }
+.ms-cap { font-size: 13px; color: var(--muted); margin-top: 8px; }
+@media (max-width: 640px) {
+  .qa-head { display: none; }
+  .qa-row, .qa-a.two { grid-template-columns: 1fr; gap: 10px; }
+}
+/* Review 2, C4: the two remeasure boxes are the same height */
+.qa-a.two > div { display: flex; flex-direction: column; }
+.qa-a.two > div > .ms { flex: 1; justify-content: center; }
+/* Review 2, C8/C11: phase tags so the MVP → after-launch switch is obvious */
+.tag.phase { display: inline-block; font-size: 13px; font-weight: 700; letter-spacing: .04em; padding: 4px 12px; border-radius: 999px; background: var(--lime); color: #171717; margin-bottom: 10px; }
+.tag.phase.two { background: var(--blue); color: #fff; }
+/* Review 3: the two remeasure boxes share one layout (alert on top, buttons in one row at the bottom) */
+.qa-a.two > div > .ms { justify-content: flex-start; }
+.qa-a.two .ms-btns { flex-wrap: nowrap; margin-top: auto; }
+.qa-a.two .ms-btn { font-size: 11px; padding: 5px 8px; white-space: nowrap; }
+/* Review 3 fix: boxes share row 1 (same height), captions share row 2; columns exactly equal */
+.qa-a.two { grid-template-columns: minmax(0,1fr) minmax(0,1fr); grid-template-rows: auto auto; grid-auto-flow: column; column-gap: 14px; row-gap: 0; }
+.qa-a.two > div { display: contents; }
+.qa-a.two .ms-btns { flex-wrap: wrap; }
+@media (max-width: 640px) {
+  .qa-a.two { display: block; }
+  .qa-a.two > div { display: block; margin-bottom: 14px; }
+}
+.qa-a.two .ms { padding: 12px; }
+.qa-a.two .ms-btns { gap: 6px; }
+.qa-a.two .ms-btn { padding: 4px 7px; }
+.qa-a.two .ms-btns { flex-direction: column; align-items: flex-start; }

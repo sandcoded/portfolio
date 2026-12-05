@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Self-Service Portal · Sandra Atchison</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=9">
+<link rel="stylesheet" href="css/style.css?v=17">
 </head>
 <body>
 
@@ -25,15 +25,16 @@
   <div class="wrap">
     <p class="eyebrow">Case study · B2B SaaS</p>
     <h1>One login replaced three systems</h1>
-    <p class="lede" style="font-family:var(--serif);font-style:italic;">Building the company's first self-service customer portal and cutting the scope that didn't earn its place.</p>
+    <p class="lede" style="font-family:var(--serif);font-style:italic;">Building the company's first self-service customer portal and cutting scope to what delivered value.</p>
     <div class="case-meta">
       <span><b>My role:</b> Director of Product</span>
       <span><b>Login:</b> the same account clinicians use for the testing app</span>
       <span><b>Customers:</b> health plans and in-home health assessment companies, from national insurers down to individual provider groups</span>
     </div>
-    <div class="stats three">
+    <p class="eyebrow" style="margin-top:32px;">Outcomes</p>
+    <div class="stats three" style="margin-top:0;">
       <div class="stat"><div class="num">70%</div><div class="label">fewer support calls in year one (8,955 → 2,662)</div></div>
-      <div class="stat"><div class="num">3</div><div class="label">old systems retired into the portal</div></div>
+      <div class="stat"><div class="num">3 → 1</div><div class="label">legacy systems merged into one portal</div></div>
       <div class="stat"><div class="num">~$240K</div><div class="label">a year saved in licenses and manual work</div></div>
     </div>
 
@@ -48,12 +49,12 @@
           <div class="pm-body">
             <div class="pm-h">Where would you like to go?</div>
             <div class="pm-cards">
-              <div class="pm-card"><div class="t">User management</div><div class="d">Manage logins and account settings</div><div class="o">Open →</div></div>
-              <div class="pm-card"><div class="t">Sensors</div><div class="d">Status and activity for every sensor</div><div class="o">Open →</div></div>
-              <div class="pm-card"><div class="t">Test reports</div><div class="d">View test report PDFs</div><div class="o">Open →</div></div>
-              <div class="pm-card"><div class="t">Training reporting</div><div class="d">Course enrollment and completion</div><div class="o">Open →</div></div>
-              <div class="pm-card"><div class="t">Sites &amp; providers</div><div class="d">Manage locations and clinicians</div><div class="o">Open →</div></div>
-              <div class="pm-card"><div class="t">Analytics</div><div class="d">Usage across the organization</div><div class="o">Open →</div></div>
+              <div class="pm-card"><div class="t">User management</div><div class="d">Create and manage logins, one at a time</div><div class="o">Open →</div></div>
+              <div class="pm-card"><div class="t">Sensors</div><div class="d">Status, activity, and replacement requests</div><div class="o">Open →</div></div>
+              <div class="pm-card"><div class="t">Sites</div><div class="d">Add, edit, and view locations</div><div class="o">Open →</div></div>
+              <div class="pm-card"><div class="t">Providers</div><div class="d">Add, edit, and view providers</div><div class="o">Open →</div></div>
+              <div class="pm-card"><div class="t">Operators</div><div class="d">Add, edit, and view the clinicians who run tests</div><div class="o">Open →</div></div>
+              <div class="pm-card"><div class="t">Patients</div><div class="d">Add patients and test orders, one at a time</div><div class="o">Open →</div></div>
             </div>
           </div>
         </div>
@@ -81,12 +82,12 @@
   <div class="wrap narrow prose">
     <p class="eyebrow">Proving it</p>
     <h2>Making the case with data</h2>
-    <p>To make the case with data, I asked support for a full year of calls, sorted by category.</p>
+    <p>I asked support for a full year of calls, sorted by category.</p>
     <p>Then I set a target before building anything:</p>
     <ol class="steps">
-      <li>Tagged every call type a self-service portal could handle</li>
-      <li>Assumed only <strong>75%</strong> of those would actually go away, since some people always call anyway</li>
-      <li>That came to <strong>57.8%</strong> of all calls, and I rounded <strong>down to 55%</strong> to stay conservative</li>
+      <li>Tagged every call type a self-service portal could handle: about <strong>6,900 of 8,955 calls (77%)</strong></li>
+      <li>Of those, assumed <strong>75%</strong> (about 5,200) would actually go away, since some people will always call</li>
+      <li>That's <strong>57.8%</strong> of all calls. I rounded <strong>down to 55%</strong> to stay conservative.</li>
     </ol>
     <p>The data, plus a simple point that customers expect self-service from any modern software company, got the project funded.</p>
   </div>
@@ -97,33 +98,20 @@
     <p class="eyebrow">Saying no</p>
     <h2>Killing my own idea</h2>
     <p>Patient import was my idea: let customers upload a list of patients so their tests were ready to go. I was sure they needed it.</p>
-    <p>Then I dug in. Only <strong>2 or 3 customers</strong> ever sent patient lists, on no regular schedule. They emailed the list to their account manager, who loaded it through a clunky internal tool. Our largest customers already sent patient orders automatically through EHR integrations and data files. Building it meant heavy validation work, and it <strong>wouldn't have unlocked a single new customer,</strong> so the account managers kept handling those few lists.</p>
-    <p>So I cut it. I also held off on letting customers <strong>add many users at once from a spreadsheet.</strong> That paid off later: when clinician training moved into the portal, the training app had built its own version that created accounts without our validation. We built it once, in the portal, with logic that handles new and existing users and enrolls them in training.</p>
-    <div class="pm" style="margin:20px 0;">
-      <div class="pm-top"><b>Customer Portal</b><span>Administrator</span></div>
-      <div class="pm-body">
-        <div class="pm-panel" style="border-top-color:#C9CED6;">
-          <div class="pm-err" style="margin:0 0 10px;border:1px solid #E7A3A3;"><b>Please fix the following errors:</b> facility code or location is required.</div>
-          <table>
-            <tr><th>Email</th><th class="hide-sm">First name</th><th class="hide-sm">Last name</th><th>Facility</th></tr>
-            <tr><td>user.one@example.com</td><td class="hide-sm">Jordan</td><td class="hide-sm">Lee</td><td><span class="pm-field" style="display:block;color:#8A8F96;">Select location ▾</span><span style="color:#B23A3A;font-size:11px;">Facility code or location is required.</span></td></tr>
-            <tr><td>user.two@example.com</td><td class="hide-sm">Sam</td><td class="hide-sm">Rivera</td><td><span class="pm-field" style="display:block;color:#8A8F96;">Select location ▾</span><span style="color:#B23A3A;font-size:11px;">Facility code or location is required.</span></td></tr>
-            <tr><td>user.three@example.com</td><td class="hide-sm">Alex</td><td class="hide-sm">Chen</td><td><span class="pm-field" style="display:block;">North Clinic ▾</span></td></tr>
-          </table>
-          <div style="text-align:right;margin-top:10px;"><span class="pm-btn blue" style="opacity:.55;">Upload accounts</span></div>
-        </div>
-      </div>
-    </div>
+    <p>Then I dug in. Only <strong>2 to 3 customers</strong> ever sent patient lists, on no regular schedule. They emailed the list to their account manager, who loaded it through a clunky internal tool. Our largest customers already sent patient orders automatically through EHR integrations and data files. Building it meant heavy validation work, and it <strong>wouldn't have unlocked a single new customer,</strong> so the account managers kept handling those few lists, and <strong>I cut the feature.</strong></p>
+    <p>I also held off on letting customers <strong>add many users at once from a spreadsheet.</strong> Because customer accounts were nested in a hierarchy, it needed its own design and a lot of validation: new or existing account, which welcome email to send, and which template. That was too much for a first release, so in the MVP, admins added users one at a time.</p>
   </div>
 </section>
 
 <section>
   <div class="wrap narrow prose">
-    <p class="eyebrow">What it grew into</p>
-    <h2>From a password tool to the customer's home base</h2>
-    <p><strong>At launch, customers could finally do it themselves:</strong></p>
-    <div class="tiles"><div class="tile"><div class="icowrap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l3 3M14 9l2 2"/></svg></div><b>Reset passwords</b><span>Their own, or any user's as an admin</span></div><div class="tile"><div class="icowrap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-4 3-6 6.5-6s6 2 6.5 6"/><path d="M16 4.5a3 3 0 010 6M18 14c2 .8 3.2 2.8 3.5 6"/></svg></div><b>Manage users</b><span>Create, edit, enable, disable</span></div><div class="tile"><div class="icowrap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><b>Sites &amp; providers</b><span>View locations and clinicians</span></div><div class="tile"><div class="icowrap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></div><b>Settings</b><span>See account configurations</span></div><div class="tile"><div class="icowrap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a10 10 0 0114 0M8 15a6 6 0 018 0"/><circle cx="12" cy="18.5" r="1.2"/></svg></div><b>Sensor status</b><span>Status and recent activity</span></div><div class="tile"><div class="icowrap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 00-14-5L4 8M4 4v4h4M4 13a8 8 0 0014 5l2-2M20 20v-4h-4"/></svg></div><b>Replacements</b><span>Request a new sensor</span></div></div>
-    <p>Access followed each customer's org chart: a parent organization saw everything beneath it, and each site or provider group saw only its own data.</p>
+    <span class="tag phase">PHASE 1 · THE MVP</span>
+    <h2>What launched</h2>
+    <p><strong>At launch, customers could handle these on their own, without calling:</strong></p>
+    <div class="tiles"><div class="tile"><div class="icowrap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l3 3M14 9l2 2"/></svg></div><b>Reset passwords</b><span>Their own, or any user's as an admin</span></div><div class="tile"><div class="icowrap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-4 3-6 6.5-6s6 2 6.5 6"/><path d="M16 4.5a3 3 0 010 6M18 14c2 .8 3.2 2.8 3.5 6"/></svg></div><b>Manage users</b><span>Create, edit, enable, disable, one at a time</span></div><div class="tile"><div class="icowrap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><b>Sites, providers &amp; operators</b><span>Add, edit, and view</span></div><div class="tile"><div class="icowrap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M8 5.5H6v15h12v-15h-2"/><path d="M9 12h6M9 16h4"/></svg></div><b>Patients</b><span>Add patients and test orders, one at a time</span></div><div class="tile"><div class="icowrap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a10 10 0 0114 0M8 15a6 6 0 018 0"/><circle cx="12" cy="18.5" r="1.2"/></svg></div><b>Sensor status</b><span>Status and recent activity</span></div><div class="tile"><div class="icowrap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 00-14-5L4 8M4 4v4h4M4 13a8 8 0 0014 5l2-2M20 20v-4h-4"/></svg></div><b>Replacements</b><span>Request a new sensor</span></div><div class="tile"><div class="icowrap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></div><b>Settings</b><span>See account configurations</span></div></div>
+    <p class="small muted" style="margin-top:-4px;">Admins could add and edit. Other users could only view.</p>
+    <p>Letting admins manage their own users meant the portal had to know who could see what, for customers ranging from national insurers to single provider groups. Access followed each customer's org chart: a parent organization saw everything beneath it, and each site or provider group saw only its own data.</p>
+    <p>That first release was bigger than it needed to be. More on that in <a href="#differently">What I'd do differently</a>.</p>
     <div class="pm" style="margin:20px 0;">
       <div class="pm-top"><b>Customer Portal</b><span>Administrator</span></div>
       <div class="pm-body">
@@ -140,12 +128,51 @@
       </div>
     </div>
     <p class="small muted" style="margin-top:-8px;">Sensor status and activity: something customers had never been able to see before. Recreated without real names or data.</p>
-    <h3 style="margin-top:28px;">Then it absorbed three old systems</h3>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow prose">
+    <span class="tag phase two">PHASE 2 · AFTER LAUNCH</span>
+    <h2>What it grew into</h2>
+    <p>After launch, we moved to shipping about every three weeks, and the portal took over three older systems:</p>
     <div class="stats three" style="margin-top:14px;">
       <div class="stat"><div class="icowrap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></div><div class="num" style="font-size:24px;">Test reports</div><div class="label">Was a clunky file server. Now in the portal.</div></div>
       <div class="stat"><div class="icowrap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></div><div class="num" style="font-size:24px;">Training</div><div class="label">Was an outsourced app. Now built in, with the reports needed for ANAB accreditation.</div></div>
       <div class="stat"><div class="icowrap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><div class="num" style="font-size:24px;">Analytics</div><div class="label">Was a separate, slow tool. Now embedded in the portal.</div></div>
     </div>
+    <p style="margin-top:24px;">Holding off on bulk upload paid off when we absorbed the training app. It had already built its own upload that created accounts without our validation. We built one upload in the portal instead, with logic that handles new and existing users and enrolls them in training.</p>
+    <div class="pm" style="margin:20px 0;">
+      <div class="pm-top"><b>Customer Portal</b><span>Administrator</span></div>
+      <div class="pm-body">
+        <div class="pm-panel" style="border-top-color:#C9CED6;">
+          <div class="pm-err" style="margin:0 0 10px;border:1px solid #E7A3A3;"><b>Please fix the following errors:</b> facility code or location is required.</div>
+          <table>
+            <tr><th>Email</th><th class="hide-sm">First name</th><th class="hide-sm">Last name</th><th>Facility</th></tr>
+            <tr><td>user.one@example.com</td><td class="hide-sm">Jordan</td><td class="hide-sm">Lee</td><td><span class="pm-field" style="display:block;color:#8A8F96;">Select location ▾</span><span style="color:#B23A3A;font-size:11px;">Facility code or location is required.</span></td></tr>
+            <tr><td>user.two@example.com</td><td class="hide-sm">Sam</td><td class="hide-sm">Rivera</td><td><span class="pm-field" style="display:block;color:#8A8F96;">Select location ▾</span><span style="color:#B23A3A;font-size:11px;">Facility code or location is required.</span></td></tr>
+            <tr><td>user.three@example.com</td><td class="hide-sm">Alex</td><td class="hide-sm">Chen</td><td><span class="pm-field" style="display:block;">North Clinic ▾</span></td></tr>
+          </table>
+          <div style="text-align:right;margin-top:10px;"><span class="pm-btn blue" style="opacity:.55;">Upload accounts</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="small muted" style="margin-top:-8px;">The portal checks every row and shows what to fix before an upload is accepted. The training app's own upload skipped these checks, so a list could go through without passing them. Recreated without real names.</p>
+    <div class="pm" style="margin:20px 0;">
+      <div class="pm-top"><b>Customer Portal</b><span>Administrator</span></div>
+      <div class="pm-body">
+        <div class="pm-h">Where would you like to go?</div>
+        <div class="pm-cards">
+              <div class="pm-card"><div class="t">User management</div><div class="d">Manage logins and account settings</div><div class="o">Open →</div></div>
+              <div class="pm-card"><div class="t">Sensors</div><div class="d">Status and activity for every sensor</div><div class="o">Open →</div></div>
+              <div class="pm-card"><div class="t">Test reports</div><div class="d">View test report PDFs</div><div class="o">Open →</div></div>
+              <div class="pm-card"><div class="t">Training reporting</div><div class="d">Course enrollment and completion</div><div class="o">Open →</div></div>
+              <div class="pm-card"><div class="t">Sites &amp; providers</div><div class="d">Manage locations and clinicians</div><div class="o">Open →</div></div>
+              <div class="pm-card"><div class="t">Analytics</div><div class="d">Usage across the organization</div><div class="o">Open →</div></div>
+        </div>
+      </div>
+    </div>
+    <p class="small muted" style="margin-top:-8px;">The portal home after it absorbed test reports, training, and analytics. Recreated without real names or data.</p>
     <div class="callout">One login for the portal and the testing app, and about $240K a year in licenses and manual work gone.</div>
   </div>
 </section>
@@ -164,23 +191,22 @@
     <p style="margin-top:20px;">That's about <strong>6,300 fewer calls</strong> in the first year (8,955 → 2,662), tracked by category at 3, 6, and 12 months.</p>
     <h3 style="margin-top:24px;">The biggest drops</h3>
     <div class="bars">
-<div class="barrow"><div>Password resets <strong>−89%</strong> <span class="muted small">(2,892 → 323)</span></div><div class="bartrack"><div class="b before" style="width:100%"></div><div class="b after" style="width:11.2%"></div></div></div>
-      <div class="barrow"><div>Login help <strong>−75%</strong> <span class="muted small">(1,988 → 497)</span></div><div class="bartrack"><div class="b before" style="width:100%"></div><div class="b after" style="width:25.0%"></div></div></div>
-      <div class="barrow"><div>Replacement sensor requests <strong>−53%</strong> <span class="muted small">(988 → 468)</span></div><div class="bartrack"><div class="b before" style="width:100%"></div><div class="b after" style="width:47.4%"></div></div></div>
-      <div class="barrow"><div>New user setup <strong>−53%</strong> <span class="muted small">(205 → 97)</span></div><div class="bartrack"><div class="b before" style="width:100%"></div><div class="b after" style="width:47.3%"></div></div></div>
+<div class="barrow"><div><span class="bname">Password resets</span><strong class="bpct">−89%</strong><span class="muted small bnums">(2,892 → 323)</span></div><div class="bartrack"><div class="b before" style="width:100%"></div><div class="b after" style="width:11.2%"></div></div></div>
+      <div class="barrow"><div><span class="bname">Login help</span><strong class="bpct">−75%</strong><span class="muted small bnums">(1,988 → 497)</span></div><div class="bartrack"><div class="b before" style="width:100%"></div><div class="b after" style="width:25.0%"></div></div></div>
+      <div class="barrow"><div><span class="bname">Replacement sensor requests</span><strong class="bpct">−53%</strong><span class="muted small bnums">(988 → 468)</span></div><div class="bartrack"><div class="b before" style="width:100%"></div><div class="b after" style="width:47.4%"></div></div></div>
+      <div class="barrow"><div><span class="bname">New user setup</span><strong class="bpct">−53%</strong><span class="muted small bnums">(205 → 97)</span></div><div class="bartrack"><div class="b before" style="width:100%"></div><div class="b after" style="width:47.3%"></div></div></div>
       <div class="barlegend"><span class="lb">Year before</span><span class="la">Year after</span></div>
     </div>
-    <p>These are support-line calls only. Our largest customers had dedicated account managers, and their requests never made it into this count, so the real impact is likely much larger.</p>
+    <p>These are support-line calls only. Our largest customers had dedicated account managers, and their requests never made it into this count, so the real impact is larger than this count shows.</p>
   </div>
 </section>
 
 <section>
   <div class="wrap narrow prose">
-    <p class="eyebrow">What I'd do differently</p>
+    <p class="eyebrow" id="differently">What I'd do differently</p>
     <h2>Ship smaller, sooner</h2>
     <p>Every release of our medical device app went through months of regulatory review, so we shipped about twice a year and packed each release full. I carried that habit into the portal, and the first release was much bigger than a web product needed.</p>
     <p>Next time, I'd ship the foundation first: sign-in, roles, and password reset, which alone drove <strong>2,892 calls a year</strong>. Then I'd add features in small releases.</p>
-    <p>After launch, we moved to a regular web release cadence, shipping about every three weeks.</p>
   </div>
 </section>
 

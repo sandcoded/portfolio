@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Device App Redesign · Sandra Atchison</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=9">
+<link rel="stylesheet" href="css/style.css?v=17">
 </head>
 <body>
 
@@ -37,7 +37,8 @@
       <div class="stat"><div class="num">15 sec</div><div class="label">per limb: the window where doubt crept in</div><div class="mini-vis"><svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true"><circle cx="18" cy="18" r="15" fill="none" stroke="#E2D6C6" stroke-width="4"/><circle cx="18" cy="18" r="15" fill="none" stroke="var(--teal)" stroke-width="4" stroke-dasharray="94.2" stroke-dashoffset="23" stroke-linecap="round" transform="rotate(-90 18 18)"/></svg></div></div>
     </div>
 
-    <div class="split even" style="margin-top:36px;">
+    <div class="ba">
+      <div class="side"><div class="tagrow"><span class="tag b">BEFORE</span><span class="tagnote">Unclear where and how to start</span></div>
       <div class="sketch">
         <div class="screen">
           <div class="bar">Test · patient info</div>
@@ -48,8 +49,9 @@
             <div class="cell"><div class="circle">START</div>Left foot</div>
           </div>
         </div>
-        <div class="label">Before: unclear where and how to start</div>
-      </div>
+      </div></div>
+      <div class="arrow">→</div>
+      <div class="side"><div class="tagrow"><span class="tag a">AFTER</span><span class="tagnote">One guided step at a time</span></div>
       <div class="sketch">
         <div class="screen">
           <div class="progress"><span class="dot on"></span><span class="line"></span><span class="dot"></span><span class="line"></span><span class="dot"></span><span class="line"></span><span class="dot"></span></div>
@@ -58,8 +60,7 @@
           <div class="big">15</div>
           <div class="ok">✓ Good measurement quality · Continue to left hand</div>
         </div>
-        <div class="label">After: one guided step at a time</div>
-      </div>
+      </div></div>
     </div>
   </div>
 </header>
@@ -79,8 +80,7 @@
     </div>
     <p>Did the patient move? Is the test ruined? Should they stop and start over?</p>
     <p>Many clinicians <strong>did stop</strong>. They <strong>restarted tests that would have come out fine</strong>. Others pushed through and then got a warning at the end blaming movement, temperature, or lighting, <strong>without saying which</strong>. Even the IFU hedged: an orange result <em>might</em> still be usable.</p>
-    <p>Over time, clinicians stopped trusting what the app was telling them.</p>
-    <p>So clinicians kept calling with the same questions, even after training.</p>
+    <p>Clinicians couldn't tell what the app wanted them to do, so they kept calling with the same questions, even after training.</p>
   </div>
 </section>
 
@@ -91,12 +91,12 @@
     <p>It reached me as a documentation request: rewrite the measurement-quality section of the Instructions for Use (IFU), the device's user manual, so clinicians would stop calling.</p>
     <p>So I ran the test myself, step by step. The software was working exactly as designed. There was no bug to file.</p>
         <ul>
-      <li><strong>Two checks, one confusing screen.</strong> The app ran the FDA-cleared results algorithm plus a separate quality algorithm that flagged readings affected by patient movement or environmental factors, like a ceiling fan, ambient light, or noise, but still good enough to produce a result. Its color changed live, before it had enough data, so clinicians read it as a final result.</li>
+      <li><strong>A warning that looked like a result.</strong> The app ran the FDA-cleared results algorithm plus a separate quality algorithm that flagged readings affected by patient movement or environmental factors, like a ceiling fan, ambient light, or noise, but still good enough to produce a result. Its color changed live, before it had enough data, so clinicians read it as a final result.</li>
       <li><strong>The color didn't tell them what to do.</strong> Clinicians couldn't tell whether orange meant anything, even on tests that really were poor. Some stopped tests that would have passed; others treated orange and not-orange the same.</li>
-      <li><strong>Four START buttons, no order.</strong> One screen showed all four limbs at once. A pulsing circle hinted where to start, but nothing stopped a clinician from measuring in any order.</li>
-      <li><strong>One field, two jobs.</strong> The same patient field searched existing patients and accepted new ones typed in by hand, so clinicians never knew which one they were doing.</li>
+      <li><strong>No set order.</strong> One screen showed all four limbs at once. A pulsing circle hinted where to start, but nothing stopped a clinician from measuring in any order.</li>
+      <li><strong>A dual-purpose patient field.</strong> The same patient field searched existing patients and accepted new ones typed in by hand, so clinicians never knew which one they were doing.</li>
     </ul>
-    <p>The app had never had a designer, and it showed. A user manual rewrite would not fix that.</p>
+    <p>The app had never had a designer, and no user manual rewrite would fix that.</p>
   </div>
 </section>
 
@@ -104,10 +104,9 @@
   <div class="wrap narrow prose">
     <p class="eyebrow">Getting the green light</p>
     <h2>Using a new product to fix an old one</h2>
-    <p>Rebuilding an app that technically works is hard to justify.</p>
-    <p>But a new product was on the way: a heart-failure screening test that would live as a module inside the same app. It would share the same patient flow and some of the same screens, though its test steps and results page were different.</p>
+    <p>Rebuilding an app that technically works is hard to justify, but a new product was on the way: a heart-failure screening test that would live as a module inside the same app. It would share the same patient flow and some of the same screens, though its test steps and results page were different.</p>
     <p>So I made the case: don't bolt a new test onto an old design. Modernize the whole app once, and build both tests on the new foundation.</p>
-    <p>We sequenced it. The first release brought the heart-failure module into the app. The next, 5.1, delivered the full redesign.</p>
+    <p>The first release brought the heart-failure module into the app. The next, 5.1, delivered the full redesign.</p>
     <p>The redesign was the last piece of a larger 5.x modernization: moving the app to the cloud, requiring individual logins, and adding EHR integrations and single sign-on for large customers.</p>
   </div>
 </section>
@@ -124,7 +123,6 @@
   <div class="wrap narrow prose">
     <p class="eyebrow">The fix</p>
     <h2>The fix: change when the software speaks</h2>
-    <p>The core change was <em>when</em> the software speaks.</p>
     <table class="t">
       <tr><th>Before</th><th>After</th></tr>
       <tr><td>A live color shifted mid-test</td><td><strong>Silence for the full 15 seconds</strong>, then one verdict</td></tr>
@@ -141,19 +139,48 @@
     <p class="eyebrow">How we knew it worked</p>
     <h2>Upgraded customers stopped calling</h2>
     <p>We never ran a formal A/B test, but customers upgraded on their own schedules, so for months the old and new versions were in use side by side: same device, same kind of clinicians and patients, different software.</p>
-    <div class="cmp">
-      <div class="col old">
-        <h4>Old version</h4>
-        <div class="bubble">Do I need to stop it?</div><br>
-        <div class="bubble">Is this a real measurement?</div><br>
-        <div class="bubble">Should I remeasure?</div>
-        <div class="note">Customers who hadn't upgraded kept calling with the same questions.</div>
+    <div class="qa">
+      <div class="qa-head"><span>What clinicians kept calling about</span><span>What the new screen says</span></div>
+      <div class="qa-row">
+        <div class="qa-q"><div class="bubble">Do I need to stop it?</div></div>
+        <div class="qa-a">
+          <div class="ms timer">
+            <div class="ms-ring">15</div>
+            <div><div class="ms-title">Right hand</div><div class="ms-text">Remind the patient to remain still and quiet.</div><span class="ms-btn">Stop Measurement</span></div>
+          </div>
+          <div class="ms-cap">During the 15 seconds: a plain countdown, no color to react to.</div>
+        </div>
       </div>
-      <div class="col new">
-        <h4>New version</h4>
-        <div class="okbox"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" style="stroke:#23573F"><path d="M5 12l5 5L20 7"/></svg> Good measurement quality · Continue to left hand</div>
-        <div class="note" style="color:var(--peach-text);margin-top:14px;">Clear answers on screen. Upgraded customers stopped calling with workflow questions.</div>
+      <div class="qa-row">
+        <div class="qa-q"><div class="bubble">Is this a real measurement?</div></div>
+        <div class="qa-a">
+          <div class="ms">
+            <div class="ms-alert good"><b>✓ Good Measurement Quality!</b><span>Continue to the next limb.</span></div>
+            <div class="ms-btns"><span class="ms-btn primary">Continue to Left Hand</span><span class="ms-btn">Remeasure Limb</span></div>
+          </div>
+          <div class="ms-cap">A clear verdict, only after the measurement is done.</div>
+        </div>
       </div>
+      <div class="qa-row">
+        <div class="qa-q"><div class="bubble">Should I remeasure?</div></div>
+        <div class="qa-a two">
+          <div>
+            <div class="ms">
+              <div class="ms-alert warn"><b>Weak Signal!</b><span>Check sensor and patient position, try another digit. Remeasure limb.</span></div>
+              <div class="ms-btns"><span class="ms-btn">Continue to Left Hand</span><span class="ms-btn primary">Remeasure Limb</span></div>
+            </div>
+            <div class="ms-cap"><strong>May remeasure:</strong> the cause and the fix, and they can still continue.</div>
+          </div>
+          <div>
+            <div class="ms">
+              <div class="ms-alert warn"><b>Irregular measurement</b><span>Place sensor on another digit, minimize movement, and check patient position. Remeasure limb or skip limb if notification reappears.</span></div>
+              <div class="ms-btns"><span class="ms-btn primary">Remeasure Limb</span><span class="ms-link">Skip Limb</span></div>
+            </div>
+            <div class="ms-cap"><strong>Must remeasure:</strong> no continue button. Remeasure, or skip the limb.</div>
+          </div>
+        </div>
+      </div>
+      <p class="small muted" style="margin-top:6px;">Screens recreated without branding or patient details.</p>
     </div>
   </div>
 </section>

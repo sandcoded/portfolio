@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Already Yours · Sandra Atchison</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=9">
+<link rel="stylesheet" href="css/style.css?v=17">
 </head>
 <body>
 
@@ -27,11 +27,12 @@
       <p class="eyebrow">Case study · From a 219-page booklet to one screen</p>
       <h1>Already Yours</h1>
       <p class="lede" style="font-family:var(--serif);font-style:italic;margin-bottom:10px;">Your benefits within reach</p>
-      <p class="lede">A web app that reads a Medicare Advantage member's insurance card and shows every extra benefit in plain language: what's free, what it's worth, and when it runs out.</p>
+      <p class="lede">A web app that reads a Medicare Advantage member's insurance card and shows every extra benefit in plain language.</p>
+      <p class="lede-points">What's free · What it's worth · When it runs out</p>
       <div class="case-meta">
         <span><b>My role:</b> Team lead, product</span>
         <span><b>Timeline:</b> 2 weeks of discovery and design, then 8 weeks building with engineering (late Sept – Dec 1, 2026)</span>
-        <span><b>Team:</b> core team of about 10: 2 PMs, a designer, and engineering and data science interns</span>
+        <span><b>Team:</b> core team of 10: 2 PMs, a designer, and engineering and data science interns</span>
         <span><b>Status:</b> Live at <a href="https://alreadyyours.org" data-goatcounter-click="click-live-app">alreadyyours.org</a></span>
       </div>
     </div>
@@ -44,10 +45,10 @@
   </div>
   <div class="wrap">
     <div class="stats">
-      <div class="stat"><div class="num">~10</div><div class="label">people on the core team</div></div>
+      <div class="stat"><div class="num">10</div><div class="label">people on the core team</div></div>
       <div class="stat"><div class="num">8 weeks</div><div class="label">building with engineering, to MVP</div></div>
       <div class="stat"><div class="num">8 insurers</div><div class="label">plans across 9 states, from Florida to Washington</div></div>
-      <div class="stat"><div class="num">200+</div><div class="label">pages in each plan booklet, every fact checked by a person</div></div>
+      <div class="stat"><div class="num">200+</div><div class="label">pages per plan booklet. AI pulled each fact with its page number, and a person checked every one.</div></div>
     </div>
   </div>
 </header>
@@ -77,11 +78,11 @@
   <div class="wrap narrow prose">
     <p class="eyebrow">AI hypothesis</p>
     <h2>What we set out to prove</h2>
-    <div class="callout" style="font-size:20px;line-height:1.5;"><strong>We believed</strong> that an AI model reading a photo of a Medicare Advantage card could narrow it to the right plan, <strong>so that</strong> a member confirms their plan in one tap and sees only their real benefits in plain language, <strong>because</strong> every fact on screen comes from a human-checked catalog, not the model.</div>
+    <div class="callout" style="font-size:20px;line-height:1.5;"><strong>We believed</strong> that an AI model reading a photo of a Medicare Advantage card could narrow it to the right plan, <strong>so that</strong> a member confirms their plan in one tap and sees only their real benefits in plain language, pulled from a human-verified catalog.</div>
     <h3>We'd know it worked if</h3>
     <ul>
-      <li>The right plan shows up on the short list for at least 9 in 10 test cards</li>
-      <li>The app says "we couldn't tell" instead of guessing</li>
+      <li>The right plan makes the short list at least 90% of the time</li>
+      <li>When the scan can't match a plan with confidence, the app says so and offers search instead of guessing</li>
       <li>Zero wrong amounts, limits, or conditions</li>
       <li>Testers have a moment of delight: finding a benefit they didn't know they had</li>
     </ul>
@@ -100,8 +101,8 @@
       <p><strong>4. We mapped who's behind each benefit.</strong> Every plan we studied splits its extras across <strong>4 or more outside companies</strong> (dental, vision, hearing, fitness, rides, meals). Members have no single place to look.</p>
     </div>
     <div class="split" style="margin-top:12px;">
-      <figure class="figure"><img src="images/ay-reviews-1.png" alt="Review analysis board for the first competitor app"><figcaption>Review analysis, app 1</figcaption></figure>
-      <figure class="figure"><img src="images/ay-reviews-2.png" alt="Review analysis board for the second competitor app"><figcaption>Review analysis, app 2</figcaption></figure>
+      <figure class="figure"><a class="zoom" href="images/ay-reviews-1.png"><img src="images/ay-reviews-1.png" alt="Review analysis board for the first competitor app"></a><figcaption>Review analysis, app 1 · click to enlarge</figcaption></figure>
+      <figure class="figure"><a class="zoom" href="images/ay-reviews-2.png"><img src="images/ay-reviews-2.png" alt="Review analysis board for the second competitor app"></a><figcaption>Review analysis, app 2 · click to enlarge</figcaption></figure>
     </div>
     <div class="narrow">
       <h3 style="margin-top:20px;">What it meant for the design</h3>
@@ -110,13 +111,13 @@
         <tr><td>Money expires unnoticed</td><td>The reset date shown on every benefit</td></tr>
         <tr><td>Nobody explains the plan</td><td>Plain-language pages, checked against the booklet</td></tr>
         <tr><td>4+ vendors per plan</td><td>One screen, with who to call for each benefit</td></tr>
-        <tr><td>Apps start from shopping and IDs</td><td>Start from a photo of the card</td></tr>
+        <tr><td>Other apps ask for a member ID first and focus on shopping</td><td>Start from a photo of the card</td></tr>
         <tr><td>Approval surprises</td><td>A clear "prior authorization required" alert</td></tr>
       </table>
     </div>
     <div class="sketch" style="margin:24px 0;">
       <p style="margin:0 0 4px;font-weight:600;color:var(--ink);">One plan, seven companies</p>
-      <p class="small muted" style="margin:0 0 12px;">A single Florida plan we mapped. Each benefit is run by a different outside company.</p>
+      <p class="small muted" style="margin:0 0 12px;">In one Florida plan we mapped, each benefit is run by a different outside company.</p>
       <div class="chips">
         <span class="chip"><b>OTC card</b> · prepaid card vendor</span>
         <span class="chip"><b>Dental</b> · LIBERTY Dental</span>
@@ -138,7 +139,7 @@
     <p><strong>Mike</strong> joined our bootcamp team as a first-time PM, so he was both a teammate and the person we were building for. We checked our designs and wording against how he read his own plan.</p>
     <p>When he saw his benefits on one screen for the first time:</p>
     <blockquote>"Wait, I get money for over-the-counter items? I've been paying for my vitamins out of pocket this whole time."</blockquote>
-    <p><strong>Who we designed for:</strong> the member: 65+, not very comfortable with technology. Wants to know what the plan covers and what's left to use.</p>
+    <p><strong>Who we designed for:</strong> the member, 65+ and not very comfortable with technology, who wants a simple way to know what their plan covers and which benefits are still available.</p>
   </div>
 </section>
 
@@ -147,7 +148,7 @@
     <div class="narrow prose">
       <p class="eyebrow">Design</p>
       <h2>Four ideas, one winner</h2>
-      <p>We explored four ways to show a member's benefits, and tested them against how older members actually use a phone.</p>
+      <p>We explored four ways to show a member's benefits, and tested them against how older members actually use their smartphones.</p>
     </div>
     <div class="phones four">
       <figure class="phone"><div class="frame"><img src="images/ay-concept-a.png" alt="Concept A, plain list"></div><figcaption>A. Plain list</figcaption></figure>
@@ -156,12 +157,12 @@
       <figure class="phone"><div class="frame"><img src="images/ay-concept-d.png" alt="Concept D, task-led"></div><figcaption>D. Task-led</figcaption></figure>
     </div>
     <div class="narrow">
-      <table class="t">
+      <table class="t concepts">
         <tr><th>Concept</th><th>Decision</th><th>Why</th></tr>
-        <tr><td><strong>A. Plain list</strong></td><td class="yes">✓ Kept the list</td><td>Each benefit opens its own page with a back button. When I showed versions to a few people of Medicare age, details that expanded on the same screen confused them. A new page with "back" felt familiar.</td></tr>
-        <tr><td><strong>B. Icon tiles</strong></td><td class="yes">✓ Kept the icons</td><td>Members asked for this: "If I have glasses, I'd like to see a pair of glasses," so they don't have to read a wall of words.</td></tr>
+        <tr><td><strong>A. Plain list</strong></td><td class="yes">✓ Kept the list</td><td>Each benefit opens its own page with a back button. When I showed versions to a few people of Medicare age, details that expanded on the same screen confused them. A new page with a back button felt natural and kept the list uncluttered.</td></tr>
+        <tr><td><strong>B. Icon tiles</strong></td><td class="yes">✓ Kept the icons</td><td>Members asked for visual cues: "If I have glasses, I'd like to see a pair of glasses." An icon on each benefit lets them spot it without reading a wall of words.</td></tr>
         <tr><td><strong>C. Swipe cards</strong></td><td class="no">✕ Cut</td><td>Members might not know there were more cards, and swiping sideways isn't a habit for many older users.</td></tr>
-        <tr><td><strong>D. Task-led</strong></td><td class="no">✕ Deferred</td><td>It needed extra logic we didn't need for the MVP.</td></tr>
+        <tr><td><strong>D. Task-led</strong></td><td class="no">✕ Deferred</td><td>It needed extra logic that wasn't required for the MVP.</td></tr>
       </table>
       <div class="callout">Final design: a list with icons, where each benefit opens its own page.</div>
       <h3>The journey: Scan → See → Use</h3>
@@ -190,7 +191,7 @@
     <h3>2. OCR reads the card. Deterministic matching picks the plan.</h3>
     <p>Google Cloud Vision (OCR) reads the text on the card photo. Deterministic regex and alias matching then map that text to a plan, and the member confirms the match. The app never guesses which plan someone has.</p>
     <h3>3. Human-in-the-loop data, tested like code.</h3>
-    <p>Every benefit fact went into one source workbook with a citation to its booklet page, and a person verified it before it reached the app. Schema checks and automated tests confirm the app shows exactly what the workbook says, and our data scientists built evals to measure card-reading and plan-matching accuracy. AI helped simplify the wording; people own the facts.</p>
+    <p>Every benefit fact went into one source workbook with a citation to its booklet page, and a person verified it before it reached the app. Schema checks and automated tests confirm the app shows exactly what the workbook says, and our data scientists built evals to measure card-reading and plan-matching accuracy. AI pulled the facts from the booklets and simplified the wording, and a person approved every fact.</p>
     <h3>4. If the scan fails, search still works.</h3>
     <p>Card photos are messy. If the scan can't read a card, members can still find their plan by searching.</p>
   </div>
@@ -223,7 +224,7 @@
     </ol>
     <h3 style="margin-top:28px;">Where the facts come from</h3>
     <div class="flow3">
-      <div class="step"><b>Gather</b><span>Each fact from the plan booklet, with its page, checked by a person</span></div>
+      <div class="step"><b>Gather</b><span>AI pulls each fact from the plan booklet with its page, and a person checks it</span></div>
       <div class="arr">→</div>
       <div class="step"><b>Load</b><span>Code loads the workbook into the app, with no hand-typing</span></div>
       <div class="arr">→</div>
@@ -233,7 +234,7 @@
     <div class="chips">
       <span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Python (FastAPI)</span><span class="chip">PostgreSQL</span><span class="chip">Google Cloud Vision</span><span class="chip">Cloudflare</span><span class="chip">Render</span>
     </div>
-    <p><a href="images/ay-tech-stack.png" data-goatcounter-click="click-tech-stack">See the full tech stack →</a></p>
+    <p><a class="zoom techthumb" href="images/ay-tech-stack.png" data-goatcounter-click="click-tech-stack"><img src="images/ay-tech-stack.png" alt="Already Yours tech stack diagram"><span>See the full tech stack</span></a></p>
   </div>
 </section>
 
@@ -242,7 +243,7 @@
     <p class="eyebrow">Business model</p>
     <h2>Who would pay, and why now</h2>
     <div class="duo">
-      <div class="box"><span class="icowrap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg></span><h3>Who pays</h3><p>Not members. Most likely a health plan or benefits vendor: members who don't use their benefits are less satisfied and more likely to switch plans. <strong>Not proven yet</strong>; it's the first thing we'd test.</p></div>
+      <div class="box"><span class="icowrap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg></span><h3>Who pays</h3><p>Not members. Most likely a health plan or benefits vendor. We believe members who don't use their benefits are less satisfied and more likely to switch plans. <strong>Not proven yet</strong>; it's the first thing we'd test.</p></div>
       <div class="box"><span class="icowrap"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></span><h3>Why now</h3><p>In April 2026, Medicare dropped a planned mid-year notice of unused benefits, and stopped unspent card balances from rolling over. More "use it or lose it," and no one required to remind members.</p></div>
     </div>
   </div>
@@ -255,7 +256,7 @@
     <ul>
       <li><strong>MVP released on November 28</strong> and live at alreadyyours.org</li>
       <li><strong>Card scanning works on real cards,</strong> with search as the backup</li>
-      <li><strong>It's a progressive web app (PWA),</strong> so it installs to a phone's home screen with no app store needed</li>
+      <li>Members can <strong>save it to their phone's home screen</strong> like a regular app, with no app store needed (it's a progressive web app)</li>
     </ul>
     <h2 style="margin-top:36px;">What I learned</h2>
     <ol>
@@ -263,10 +264,10 @@
       <li><strong>Plan hosting from day one.</strong> We treated going live as a late task, and nobody could test on a real phone until the build was almost done.</li>
       <li><strong>Test on real phones early.</strong> Teammates testing on their own phones caught problems our local tests never showed, like no feedback after "Email me a code" and card photos the app couldn't read.</li>
       <li><strong>A picture beats a spreadsheet.</strong> A numbered mockup showing where each line of copy went got faster, clearer questions from engineers.</li>
-      <li><strong>The data problem doesn't scale by hand, and it doesn't scale by AI alone.</strong> No single document had everything. We started with each plan's Evidence of Coverage, filled gaps from the Summary of Benefits and member guides, and sometimes had to check the insurer's website just to learn who the hearing vendor was. Every plan needed a different mix of sources. Letting AI do this alone isn't trustworthy yet, because nobody could verify it. What I'd test next:
+      <li><strong>Checking every fact by hand won't scale to thousands of plans, and AI can't do it alone yet.</strong> No single document had everything. We started with each plan's Evidence of Coverage, filled gaps from the Summary of Benefits and member guides, and sometimes had to check the insurer's website just to learn who the hearing vendor was. Every plan needed a different mix of sources. AI can pull the facts, but a person still has to verify them. What I'd test next:
         <ul>
-          <li>AI pulls each fact <strong>and cites where it found it</strong></li>
-          <li>It <strong>flags</strong> missing facts and places where sources disagree</li>
+          <li>Keep AI pulling each fact <strong>with its source page</strong>, as we did for our first plans</li>
+          <li>Have it <strong>flag</strong> missing facts and places where sources disagree</li>
           <li>A person reviews <strong>only the flags</strong>, not every fact</li>
           <li>Our hand-checked plans become the <strong>answer key</strong> for measuring AI accuracy before adding new ones</li>
         </ul>
@@ -275,7 +276,7 @@
     <h2 style="margin-top:36px;">What's next: AI built on verified data</h2>
     <ol>
       <li><strong>Ask about your benefit:</strong> a chatbot that answers only from your plan's checked facts and shows its source</li>
-      <li><strong>AI-assisted plan research:</strong> AI drafts each plan's facts with sources and flags conflicts, a person approves, and accuracy is measured against our hand-checked plans first</li>
+      <li><strong>AI-assisted plan updates:</strong> each year, AI compares a plan's new documents to last year's checked facts and flags only what changed. It cross-checks the booklet, the Summary of Benefits, and Medicare's public plan data, and sends a person only the facts it's unsure of. Accuracy is measured against our hand-checked plans first.</li>
       <li><strong>Reminders before money runs out:</strong> <em>"Your $50 for OTC health items resets in two weeks."</em></li>
     </ol>
   </div>
@@ -290,6 +291,7 @@
 
 <footer><div class="wrap">© 2026 Sandra Atchison</div></footer>
 <script data-goatcounter="https://sandcoded.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="js/zoom.js?v=1"></script>
 <script src="feedback.js?v=5"></script>
 </body>
 </html>
