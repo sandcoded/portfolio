@@ -562,3 +562,7 @@ a.techthumb img { width: 260px; max-width: 100%; border: 1px solid var(--line); 
   .qa { width: 880px; position: relative; left: 50%; transform: translateX(-50%); }
   .qa-a.two .ms-btns { flex-wrap: nowrap; }
 }
+/* 12/5 Option B: the timer and "good" boxes are the same width as one remeasure box; captions stay below */
+@media (min-width: 641px) {
+  .qa-a:not(.two) > .ms { width: calc(50% - 7px); }
+}
